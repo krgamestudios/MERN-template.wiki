@@ -17,3 +17,4 @@ I determined that I might want to reuse some parts of the website I was planning
 
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
+* [Legal Requirements of Those Using The Template](legal)
