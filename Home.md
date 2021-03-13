@@ -2,7 +2,7 @@
 
 This is the place where you can learn about the MERN-template and it's microservices. Things like contributing to and using the MERN-template, as well as general documentation of the system as a whole or in part.
 
-# What is the MERN-template?
+## What is the MERN-template?
 
 MERN can stand for a few things, but in this case it means "MariaDB, Express, React and Nodejs". This are a series of technologies commonly used to create websites (also known as a "stack").
 
