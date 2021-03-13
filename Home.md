@@ -11,6 +11,7 @@ I determined that I might want to reuse some parts of the website I was planning
 # Start Here
 
 * [Setup The Vanilla Server](tutorial-setup)
+* [Troubleshooting](troubleshooting)
 
 # Documentation
 
