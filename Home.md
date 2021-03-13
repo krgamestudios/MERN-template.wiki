@@ -18,3 +18,8 @@ I determined that I might want to reuse some parts of the website I was planning
 * [Legal Requirements of Those Using The Template](legal)
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
+
+# Modding Guide
+
+* [CSS and Styling](mod-style)
+* [Core Server Leaderboard](mod-leaderboard)
