@@ -4,9 +4,9 @@ This is the place where you can learn about the MERN-template and it's microserv
 
 # Start Here
 
-* [Setup The Vanilla Server](tutorial-setup.md)
+* [Setup The Vanilla Server](tutorial-setup)
 
 # Documentation
 
-* [Folder Structure](structure-folders.md)
-* [Microservices](microservices.md)
+* [Folder Structure](structure-folders)
+* [Microservices](microservices)
