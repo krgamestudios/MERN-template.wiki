@@ -19,6 +19,7 @@ I determined that I might want to reuse some parts of the website I was planning
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
 * [Authentication and JWTs](authentication)
+* [configure-script.js and docker-compose.yml](configuration)
 
 # Modding Guide
 
