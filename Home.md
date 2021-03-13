@@ -18,6 +18,7 @@ I determined that I might want to reuse some parts of the website I was planning
 * [Legal Requirements of Those Using The Template](legal)
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
+* [Authentication and JWTs](authentication)
 
 # Modding Guide
 
