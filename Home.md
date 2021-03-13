@@ -15,6 +15,6 @@ I determined that I might want to reuse some parts of the website I was planning
 
 # Documentation
 
+* [Legal Requirements of Those Using The Template](legal)
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
-* [Legal Requirements of Those Using The Template](legal)
