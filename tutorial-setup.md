@@ -1,3 +1,5 @@
+# WARNING: This tutorial is still a work in progress - don't use it!
+
 # Setup Tutorial
 
 Hello! This is the tutorial for setting up the MERN-template. If you haven't already, I recommend you download the MERN-template from here:
