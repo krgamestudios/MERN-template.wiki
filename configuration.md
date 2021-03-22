@@ -6,7 +6,7 @@ There are a set of tools for configuration included in the core project and it's
 
 This is detailed more completely in [the setup tutorial](tutorial-setup), but this prompts for a number of inputs, and generates three files using that input.
 
-Each [microservice](microservices) has it's own configure-script.js file; but the core project covers them all at once.
+Each [microservice](microservices) has it's own configure-script.js file; but the core project covers them all at once (for deployment).
 
 ### docker-compose.yml
 
