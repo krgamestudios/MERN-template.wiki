@@ -55,7 +55,7 @@ This directory is used by all repos, but the core repo has only a placeholder se
 
 ## Tools
 
-No repo currently has this directory, but eventually `tools/` will hold various utilities for building and maintaining the project manually.
+No repo currently has this directory, but eventually `tools/` will hold various utilities for building and maintaining the project automatically.
 
 ## Root
 
