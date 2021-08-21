@@ -16,7 +16,6 @@ I determined that I might want to reuse some parts of the website I was planning
 # Documentation
 
 * [Legal Requirements of Those Using The Template](legal)
-* [Development Goals](goals)
 * [Folder Structure](structure-folders)
 * [Microservices](microservices)
 * [Authentication and JWTs](authentication)
