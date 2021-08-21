@@ -24,9 +24,9 @@ I determined that I might want to reuse some parts of the website I was planning
 
 # Modding Guide
 
-* [Leaderboards](mod-leaderboard)
-* [Energy Systems](mod-energy)
-* [Economy](mod-economy)
+* [Leaderboards](mod-leaderboard) (Coming Soon)
+* [Energy Systems](mod-energy) (Coming Soon)
+* [Economy](mod-economy) (Coming Soon)
 
 # Other Files
 
