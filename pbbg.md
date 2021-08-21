@@ -1,1 +1,7 @@
-A persistent browser based game (or PBBG) is a type of web-game which occurs entirely through the web browser. The MERN-template is designed to support this type of game specifically.
+A persistent browser based game (or PBBG) is a type of web-game which occurs entirely through the web browser. The MERN-template is designed to support this type of game specifically, but is not restricted to it.
+
+Some examples of PBBGs include:
+
+* [Egg Trainer](https://eggtrainer.com/) (Built with the MERN-template itself)
+* [Imperial Conflict](https://imperialconflict.com/)
+* [Between Worlds](https://betweenworlds.net/)
