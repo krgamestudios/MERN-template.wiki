@@ -1,6 +1,6 @@
 # Folder Structure
 
-Each repository in this project has a specific folder structure that i find to be the most convenient. Here, I'll explain it.
+Each repository in this project has a specific folder structure that I find to be the most convenient. Here, I'll explain it.
 
 ```
 root/
