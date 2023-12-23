@@ -1,12 +1,24 @@
 # Welcome to the MERN-template wiki!
 
-This is the place where you can learn about the MERN-template and it's microservices. Things like contributing to and using the MERN-template, as well as general documentation of the system as a whole or in part.
+This is the place where you can learn about the MERN-template and its various associated services.
 
 ## What is the MERN-template?
 
-MERN can stand for a few things, but in this case it means "MariaDB, Express, React and Nodejs". This are a series of technologies commonly used to create websites (also known as a "stack").
+"MERN" stands for "MariaDB, Express, React and Nodejs"; these are a series of web technologies I used to build a simple, reusable template.
 
-I determined that I might want to reuse some parts of the website I was planning to make, so I wrote the template first, to make it easier to reuse. Then, I released it so other people could use it too!
+This template is built using a design pattern called "microservices" - where certain parts are separated into their own code repositories, and pulled in only when needed. The currently available services include:
+
+* News Server: https://github.com/krgamestudios/news-server
+* Auth Server: https://github.com/krgamestudios/auth-server
+* Chat Server: https://github.com/krgamestudios/chat-server
+
+These services each manage a different element of the template, but most of their documentation can be found in this wiki. The above listed services cover:
+
+* The news feed on the front page
+* Account creation and logging in
+* The ugly chat window in the bottom corner
+
+As I've developed this template, and the first game based on it, I've also written a lot about it. The goal is to document as much about it as I can, to provide a solid reference point for anyone interested in using this template.
 
 # Start Here
 

@@ -4,11 +4,11 @@ Hello! This is the tutorial for setting up a vanilla MERN-template server. If yo
 
 https://github.com/krgamestudios/MERN-template
 
-Before we begin, you should know that the MERN-template uses a [microservice architecture](microservices). What this means in practice is that "[Setting Up Deployment](#setting-up-deployment)" will pull a fresh copy of all of the microservices from docker hub, and "[Setting Up Development](#setting-up-development)" will connect to publicly available dev servers that I'm currently providing. You'll need to follow "[Setting Up Locally](#setting-up-locally)" for everything to work locally.
+Before we begin, you should know that the MERN-template uses a [microservice architecture](microservices). What this means in practice is that "[Setting Up Deployment](#setting-up-deployment)" will pull a fresh copy of all of the microservices from my docker hub, and "[Setting Up Development](#setting-up-development)" will connect to publicly available shared dev services that I'm currently providing. You'll need to follow "[Setting Up Locally](#setting-up-locally)" for everything to work locally.
 
 ## Vanilla?
 
-This just means "unedited" or "unmodified". This project is designed to be highly customizable for the average intermediate developer, so they can create their own [PBBG](pbbg).
+This just means "unedited" or "unmodified". This project is designed to be highly customizable for the average intermediate developer, so they can create their own [PBBG](pbbg), or other kind of website.
 
 ## Requirements
 
@@ -19,17 +19,19 @@ Familiarity with at least some of these technologies is a great advantage when u
 * MariaDB (and Sequelize)
 * Docker (and docker-compose)
 
-You'll also need an email address (if you use google, you'll need to enable "[less secure apps](https://support.google.com/accounts/answer/6010255?hl=en#zippy=%2Cif-less-secure-app-access-is-off-for-your-account%2Cif-less-secure-app-access-is-on-for-your-account)" so external apps can access it). I've only used this site with google so far, but feel free to experiment with other mail hosts. What's important is that you have their SMTP's web address.
+You'll also need an email address (if you use Google, which is recommended, you'll need to enable "[less secure apps](https://support.google.com/accounts/answer/6010255?hl=en#zippy=%2Cif-less-secure-app-access-is-off-for-your-account%2Cif-less-secure-app-access-is-on-for-your-account)" so external apps can access it). I've only used this site with Google so far, but feel free to experiment with other mail hosts. What's important is that you have their SMTP's web address.
 
-Update: Google has recently removed the ability to use plaintext passwords with less secure apps enabled - read the link above for more information on how to generate an "app password".
+**Update**: Google has recently removed the ability to use plaintext passwords with less secure apps enabled - read the link above for more information on how to generate an "app password".
 
-For deployment you'll also need a server (such as those provided by [linode](https://www.linode.com/)), and a domain name pointing at that server. Add some "A records" to your domain's DNS records such as "news", "auth" and "chat" which point to the same server as the main record. You'll need to add a TXT record to your DNS as well, for the domain "auth":
+For deployment you'll also need a server (such as those provided by [Digital Ocean](https://www.digitalocean.com/)), and a domain name pointing at that server (domain names can be obtained from registrars such as [Squarespace](https://domains.squarespace.com/)). Add some "A records" to your domain's DNS records such as "news", "auth" and "chat" which point to the same server as the main record. You'll need to add a TXT record to your DNS as well, for the domain "auth":
 
 ```
 "v=spf1 a ~all"
 ```
 
-This is primarily so the auth-server can send emails to validate user email addresses (if you use linode as I suggested, you'll have to open a support ticket to allow your user account to send emails via the email ports. This is linode's restriction against spammers).
+This is primarily so the auth-server can send emails to validate user email addresses.
+
+**Update**: Due to various changes by my registrar and server hosts, exactly how you obtain a server and a domain name may be different now from how I first did it - some testing is still needed.
 
 Depending on your jurisdiction, you'll also need a physical mailing address (blame America's [CAN-SPAM](https://en.wikipedia.org/wiki/CAN-SPAM_Act_of_2003) act).
 
@@ -103,7 +105,7 @@ Default Admin User:
 Default Admin Pass: 
 ```
 
-Be aware that "Email Password" is your plaintext email password, which will be stored in docker-compose.yml. It'll be safe, but generally a good idea not to use your main account for this.
+Be aware that "Email Password" is your plaintext email password, which will be stored in docker-compose.yml. It'll be safe, but generally a good idea not to use your main account password for this.
 
 "Default Admin Pass" will only appear if "Default Admin User" is set, and the generated login email will be printed to the screen (it'll use the web address for the auth-server such as "admin@auth.example.com"). This is the email address you use to log into the deployed app at first; the auth-server tries to generate this account every time it starts with 0 existing administrator accounts.
 
@@ -117,13 +119,11 @@ You might need sudo, and you could add `-d` to detach the process from the conso
 
 ## Setting Up Development
 
-Warning: Due to a HTTPS bug, this setup mode does not currently work. See [this issue](https://github.com/krgamestudios/MERN-template/issues/38) for details.
-
 For development, you'll need Nodejs and MariaDB installed and working on your machine. Remember to run `npm install` in the git repo after cloning to get all of the libraries.
 
 First, run `tools/create_database.sql` on your mariaDB instance - this will create a database called `template` and a user called `template`@`%` with the password `pikachu`.
 
-Next, copy `.envdev` into a new file called `.env` (`SECRET_ACCESS` should have the value `access`, this is the key for the dev-servers that you're about to connect to).
+Next, copy `.envdev` into a new file called `.env` (`SECRET_ACCESS` should have the value `access`, this is the key for the dev-services that you're about to connect to).
 
 Finally, it's time to run `npm run dev` in the console. This will begin the server in dev mode - it'll use the `concurrently` library to run both client and server in the same window, so you don't need two monitor terminals. If all goes well, the server should start pretty quickly, though the client will take a moment to compile.
 
@@ -133,13 +133,13 @@ At this stage, your brand new website will call out to the `dev-news` server for
 
 ## Setting Up Locally
 
-To set up the microservices locally, you'll first need to download them (probably via git):
+To set up the microservices locally, you'll first need to download them (via git):
 
-* Auth Server: https://github.com/krgamestudios/auth-server
 * News Server: https://github.com/krgamestudios/news-server
+* Auth Server: https://github.com/krgamestudios/auth-server
 * Chat Server: https://github.com/krgamestudios/chat-server
 
-Each one has it's own `configure-script.js` for independent deployment, but in this case copy the `.envdev` file to a new file called `.env` and fill out each field, ensuring that the line `SECRET_ACCESS` matches between every program (including the MERN-template).
+Each one has it's own `configure-script.js` for independent deployment, but in this case copy the `.envdev` file to a new file called `.env` and fill out each field, ensuring that the line `SECRET_ACCESS` matches between every service (including in MERN-template).
 
 Finally, open a terminal for each project, point it to the project's directory and run `npm run dev` (or `npm run local` for the MERN-template). Once each one reports that they're listening on a specific port (or when the MERN-template says it's finished compiling), then you can visit the local servers at `http://localhost:3001/`. 
 

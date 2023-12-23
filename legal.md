@@ -10,13 +10,13 @@ The MERN-template and all of it's microservices are released under the zlib lice
 
 ## Privacy Policy And Credits
 
-The website's footer links to the privacy policy and credits pages. These can be found under `client/markdown/` as markdown files; much easier to manage than handling React pages directly.
+The website's footer links to the privacy policy and credits pages. These can be found under `client/pages/static/` as react pages.
 
-Please remember to include a privacy policy with your website, and credit everyone involved in your website's creation. Tools for doing this may be coming soon.
+Please remember to include a privacy policy with your website, and credit everyone involved in your website's creation.
 
 ## Spam And Agreeing to Being Contacted
 
-One of the features built into this project is the contact flag - it's a way for the user to signal to the developer that they are OK with being contacted in the future with promotional material. This flag is saved in the `accounts` table in the `auth` database, and can be freely changed by users via their account pages. Removing this feature means you won't be able to contact *anyone*.
+One of the features built into the auth service is the contact flag - it's a way for the user to signal to the developer that they are OK with being contacted in the future with promotional material. This flag is saved in the `accounts` table in the `auth` database, and can be freely changed by users via their account pages. Removing this feature means you won't be able to contact *anyone*.
 
 If you're in America, please refer to the [CAN SPAM act of 2003](https://en.wikipedia.org/wiki/CAN-SPAM_Act_of_2003).
 

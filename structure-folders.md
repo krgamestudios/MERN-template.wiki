@@ -5,11 +5,11 @@ Each repository in this project has a specific folder structure that I find to b
 ```
 root/
   - client/
-    - markdown/
     - pages/
-      - account/
+      - accounts/
       - administration/
       - panels/
+      - static/
       - utilities/
       - app.jsx
       - dashboard.jsx
@@ -26,12 +26,14 @@ root/
     - server.js
   - tools/
     - create_database.sql
+  - test/
   - .envdev
   - .gitignore
-  - configure-script.js
   - LICENSE
-  - package.json
   - README.md
+  - configure-script.js
+  - package.json
+  - webpack.config.js
 ```
 
 These are the most common folders and files between the core project and the microservices. Some, like `client/` are only present in the core repo, while others not shown, are only present in their specific `server/` directories (such as `server/auth/` in the auth-server).
@@ -39,8 +41,6 @@ These are the most common folders and files between the core project and the mic
 ## Client
 
 This folder structure is only in the core repo, and provides the client-facing React code. Most of the components are under `client/pages/`.
-
-`client/markdown/` contains markdown files that are rendered as entire pages on their own, while `client/styles/` contains the CSS files for specific or entire areas of the project.
 
 ## Common
 
@@ -52,7 +52,7 @@ This directory is used by all repos, but the core repo has only a placeholder se
 
 ## Test
 
-`test/` contains tools for testing the projects. This will eventually house fully automated testing suites.
+`test/` contains tools for testing the services.
 
 ## Tools
 
@@ -60,4 +60,4 @@ This directory is used by all repos, but the core repo has only a placeholder se
 
 ## Root
 
-There are also a number of files in the root directory listed here, which are fairly common between the projects, and are described by their names.
+There are also a number of files in the root directory, which are fairly common between services. These cover things from legalities, to basic documentation.

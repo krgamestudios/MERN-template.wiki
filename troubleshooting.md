@@ -4,7 +4,7 @@ Sometimes, not everything goes according to plan. I'm writing up as many issues 
 
 ## Deploying the project didn't work?
 
-Try again. There are timing issues between the different containers that I still need to sort out. If it still doesn't work after 3-ish attempts, keep reading.
+Try again. There are occasionally timing issues between the different containers. If it still doesn't work after 3-ish attempts, keep reading.
 
 ## Sequelize throws an error that a certain field is missing?
 
@@ -12,7 +12,7 @@ If you just upgraded the template, try checking if any changes to the sequelize 
 
 ## I accidentally removed all admin privileges, and now I can't login!
 
-When there are 0 accounts with administrator privileges, the auth-server will try to create the default admin account (if details for it have been specified) and when it fails, it crashes. You'll have to mess with the system's database to fix it. 
+When there are 0 accounts with administrator privileges, the auth-server will try to create the default admin account (if details for it have been specified) and when it fails, it crashes. You'll have to mess with auth's database to fix it. 
 
 Run the following command on the same machine as the database container:
 
@@ -51,6 +51,6 @@ Google has recently removed the ability to use plaintext passwords with less sec
 
 ## None of These Answers My Questions!
 
-That's OK! Please contact me directly at [krgamestudios@gmail.com](mailto:krgamestudios@gmail.com) and I'll try my best to help you out. You can also contact me over [Discord as Ratstail91#6600](https://discord.gg/FQmz8TN).
+That's OK! Please contact me directly at [krgamestudios@gmail.com](mailto:krgamestudios@gmail.com) and I'll try my best to help you out.
 
 Please don't keep quiet about your issues - letting me know about them will help me improve the whole project!

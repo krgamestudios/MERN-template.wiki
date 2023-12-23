@@ -15,17 +15,7 @@ Next, you can have a quick look at the express server under `server/`. I've trie
 
 # Core Client - app.jsx
 
-Under `client/pages/` you'll find `app.jsx`, which is the main switchboard for the template's different webpages. By default, it has enough pages hooked up to serve a simple website that you can interact with. Each route uses `LazyRoute`, which is used in place of `Route` to enable code-splitting (yet another trick to reduce bandwidth).
-
-The routes have two different ways of loading a page:
-
-```jsx
-<LazyRoute path='/login' component={() => import('./accounts/login')} />
-
-<LazyRoute path='/credits' component={async () => () => <MarkdownPage content={require('../markdown/credits.md').default} />} />
-```
-
-The former loads a react-driven page, while the latter loads a Markdown driven page (these pages have HTML embedding enabled).
+Under `client/pages/` you'll find `app.jsx`, which is the main switchboard for the template's different pages. By default, it has enough pages hooked up to serve a simple website that you can interact with. Each route uses React's "lazy loading" ability, which is used to enable code-splitting (yet another trick to reduce bandwidth).
 
 Finally, at the bottom of the switch there is a ternary expression which optionally renders the `PopupChat` component if the user is logged in (i.e. the browser has an accessToken).
 
